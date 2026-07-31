@@ -1,0 +1,137 @@
+@media (max-width: 992px) {
+    .nav-list {
+        gap: 22px;
+    }
+
+    .slide-content h1 {
+        font-size: 34px;
+    }
+
+    .prodi-grid,
+    .berita-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tentang-wrapper,
+    .kontak-wrapper {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .top-bar .container {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .nav-menu {
+        position: fixed;
+        top: 90px;
+        left: -100%;
+        width: 100%;
+        background-color: var(--putih);
+        box-shadow: var(--shadow);
+        transition: 0.4s ease;
+        padding: 25px 0;
+    }
+
+    .nav-menu.aktif {
+        left: 0;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .hamburger.aktif .bar:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 5px);
+    }
+
+    .hamburger.aktif .bar:nth-child(2) {
+        opacity: 0;
+    }
+
+    .hamburger.aktif .bar:nth-child(3) {
+        transform: rotate(-45deg) translate(5px, -5px);
+    }
+
+    .hero {
+        height: 460px;
+    }
+
+    .slide-content h1 {
+        font-size: 28px;
+    }
+
+    .slide-content p {
+        font-size: 16px;
+    }
+
+    .section {
+        padding: 50px 0;
+    }
+
+    .prodi-grid,
+    .berita-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .footer-col h3::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .social-footer {
+        justify-content: center;
+    }
+
+    .peta-container {
+        height: 300px;
+    }
+}
+
+@media (max-width: 480px) {
+    .slide-content h1 {
+        font-size: 24px;
+    }
+
+    .section-header h2 {
+        font-size: 26px;
+    }
+
+    .page-header {
+        padding: 90px 0 60px;
+    }
+
+    .page-header h1 {
+        font-size: 28px;
+    }
+
+    .btn {
+        padding: 10px 22px;
+        font-size: 14px;
+    }
+
+    .back-to-top {
+        width: 40px;
+        height: 40px;
+        right: 15px;
+        bottom: 15px;
+    }
+}

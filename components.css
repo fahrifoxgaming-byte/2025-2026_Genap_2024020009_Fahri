@@ -1,0 +1,195 @@
+/* === KOMPONEN BERULANG === */
+
+/* Tombol Kembali ke Atas sudah ada di style.css */
+
+/* Kotak Ikon */
+.icon-box {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: rgba(11, 58, 99, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 28px;
+    color: var(--biru-tua);
+    transition: var(--transisi);
+}
+
+.icon-box.kecil {
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+    margin: 0;
+}
+
+.icon-box.putih {
+    background-color: var(--putih);
+}
+
+.icon-box.terang {
+    background-color: rgba(46, 139, 87, 0.1);
+    color: var(--hijau-aksen);
+}
+
+/* Kartu Standar */
+.card {
+    background: var(--putih);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-lembut);
+    padding: 25px;
+    transition: var(--transisi);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+}
+
+.card-header {
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.card-header h3 {
+    color: var(--biru-tua);
+    font-size: 18px;
+}
+
+.card-body p {
+    font-size: 14px;
+    color: var(--text-sekunder);
+    line-height: 1.7;
+}
+
+/* Daftar Ceklis */
+.daftar-ceklis {
+    margin: 15px 0;
+}
+
+.daftar-ceklis li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 0;
+    font-size: 14px;
+    color: var(--text-sekunder);
+}
+
+.daftar-ceklis li i {
+    color: var(--hijau-aksen);
+    font-size: 12px;
+}
+
+/* Tabel Informasi */
+.tabel-data {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background: var(--putih);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow-lembut);
+}
+
+.tabel-data th,
+.tabel-data td {
+    padding: 12px 15px;
+    text-align: left;
+    font-size: 14px;
+}
+
+.tabel-data th {
+    background-color: var(--biru-tua);
+    color: var(--putih);
+    font-weight: 500;
+}
+
+.tabel-data tr:nth-child(even) {
+    background-color: #f9fafb;
+}
+
+.tabel-data tr:hover {
+    background-color: #f0f4f8;
+}
+
+/* Kotak Info / Peringatan */
+.alert {
+    padding: 15px 20px;
+    border-radius: var(--radius-kecil);
+    margin: 15px 0;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.alert i {
+    margin-top: 3px;
+    font-size: 18px;
+}
+
+.alert.utama {
+    background-color: rgba(11, 58, 99, 0.08);
+    color: var(--biru-tua);
+    border-left: 4px solid var(--biru-tua);
+}
+
+.alert.sukses {
+    background-color: rgba(46, 139, 87, 0.08);
+    color: var(--hijau-aksen);
+    border-left: 4px solid var(--hijau-aksen);
+}
+
+.alert.peringatan {
+    background-color: rgba(245, 158, 11, 0.08);
+    color: #d97706;
+    border-left: 4px solid #d97706;
+}
+
+/* Tombol Halaman */
+.paginasi {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 40px;
+}
+
+.paginasi a {
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    color: var(--text-utama);
+    font-size: 14px;
+    transition: var(--transisi);
+}
+
+.paginasi a.aktif,
+.paginasi a:hover {
+    background-color: var(--biru-tua);
+    color: var(--putih);
+    border-color: var(--biru-tua);
+}
+
+/* Gambar Kotak */
+.img-bingkai {
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-lembut);
+    overflow: hidden;
+}
+
+.img-bingkai img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.img-bingkai:hover img {
+    transform: scale(1.05);
+}
